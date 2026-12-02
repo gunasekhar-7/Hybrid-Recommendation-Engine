@@ -73,7 +73,7 @@ An enterprise-ready **Hybrid Recommendation Engine** combining **Collaborative F
 
 ```bash
 # Clone the repository
-git clone https://github.com/organization/hybrid-recommendation-engine.git
+git clone https://github.com/gunasekhar-7/Hybrid-Recommendation-Engine.git
 cd "Hybrid Recommendation Engine"
 
 # Create and activate virtual environment
